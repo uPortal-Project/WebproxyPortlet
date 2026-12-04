@@ -56,5 +56,6 @@ jobs:
         with:
           distribution: ${{ matrix.java-distribution }}
           java-version: ${{ matrix.java-version }}
+          cache: maven
       - name: Build and Test
         run: ./mvnw -B package

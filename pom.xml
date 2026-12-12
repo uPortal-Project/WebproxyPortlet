@@ -311,13 +311,6 @@
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-war-plugin</artifactId>
-                <dependencies>
-                    <dependency>
-                        <groupId>org.codehaus.plexus</groupId>
-                        <artifactId>plexus-archiver</artifactId>
-                        <version>4.8.0</version>
-                    </dependency>
-                </dependencies>
                 <configuration>
                     <attachClasses>true</attachClasses>
                     <warName>${project.artifactId}</warName>
@@ -363,13 +356,6 @@
                         <groupId>org.apache.maven.plugins</groupId>
                         <artifactId>maven-war-plugin</artifactId>
                         <version>${maven-war-plugin.version}</version>
-                        <dependencies>
-                            <dependency>
-                                <groupId>org.codehaus.plexus</groupId>
-                                <artifactId>plexus-archiver</artifactId>
-                                <version>4.8.0</version>
-                            </dependency>
-                        </dependencies>
                         <configuration>
                             <classifier>localdev</classifier>
                             <warName>${project.artifactId}</warName>
